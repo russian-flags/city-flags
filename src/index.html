@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Флаги городов России</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="flags.js"></script>
+  <script defer src="catalog.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Флаги городов России</h1>
+    <div class="filters">
+      <label>Населённый пункт<input id="search" type="search" placeholder="Например, Выборг"></label>
+      <label>Регион<select id="region"><option value="">Все регионы</option></select></label>
+    </div>
+    <p id="count" role="status"></p>
+    <div id="grid"></div>
+    <template id="card">
+      <article>
+        <div class="picture"><img loading="lazy" decoding="async" alt=""></div>
+        <div class="details"><h2></h2><p></p><div class="links"><a download>Скачать SVG</a><a>Источник</a></div></div>
+      </article>
+    </template>
+    <noscript>Включите JavaScript для поиска по каталогу.</noscript>
+  </main>
+</body>
+</html>

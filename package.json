@@ -1,0 +1,16 @@
+{
+  "name": "@russian-flags/city-flags",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.js" },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "@russian-flags/arkhangelsk-oblast": "^1.0.0",
+    "@russian-flags/krasnodar-krai": "^0.1.0",
+    "@russian-flags/leningrad-oblast": "^1.1.0",
+    "@russian-flags/moscow-oblast": "^1.0.0",
+    "@russian-flags/republic-of-crimea": "^1.0.0",
+    "@russian-flags/republic-of-tatarstan": "^1.0.0",
+    "@russian-flags/samara-oblast": "^1.0.0"
+  }
+}
