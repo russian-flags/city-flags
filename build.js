@@ -1,4 +1,8 @@
 import { copyFile, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { createRequire } from 'node:module';
+import { dirname, join } from 'node:path';
+
+const require = createRequire(import.meta.url);
 
 const regions = {
   'arkhangelsk-oblast': 'Архангельская область',
@@ -18,14 +22,14 @@ const flags = [];
 for (const [regionId, region] of Object.entries(regions)) {
   const pkg = '@russian-flags/' + regionId;
   const { settlements } = await import(pkg);
-  const manifestUrl = import.meta.resolve(pkg + '/package.json');
-  const { version } = JSON.parse(await readFile(new URL(manifestUrl), 'utf8'));
+  const manifestPath = require.resolve(pkg + '/package.json');
+  const { version } = JSON.parse(await readFile(manifestPath, 'utf8'));
   const directory = new URL('flags/' + regionId + '/', output);
   await mkdir(directory, { recursive: true });
-  await copyFile(new URL('LICENSE', manifestUrl), new URL('LICENSE', directory));
+  await copyFile(join(dirname(manifestPath), 'LICENSE'), new URL('LICENSE', directory));
 
   for (const { slug, nameRu, nameEn, aliases, code } of settlements) {
-    const asset = new URL(import.meta.resolve(pkg + '/flags/' + slug + '.svg'));
+    const asset = require.resolve(pkg + '/flags/' + slug);
     const file = 'flags/' + regionId + '/' + slug + '.svg';
     await copyFile(asset, new URL(file, output));
     const source = 'https://unpkg.com/' + pkg + '@' + version + '/dist/flags/' + slug + '.svg';

@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": { "build": "node build.js" },
-  "engines": { "node": ">=22" },
+  "engines": { "node": ">=14.14.0" },
   "dependencies": {
     "@russian-flags/arkhangelsk-oblast": "^1.0.0",
     "@russian-flags/krasnodar-krai": "^0.1.0",

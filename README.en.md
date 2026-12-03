@@ -20,7 +20,7 @@ Each row shows one example. Follow a package link to explore the rest of that co
 
 ## Quick start
 
-Install Node.js 22 or later and npm, then run
+Install Node.js 14.14.0 or later and npm, then run
 
 ```sh
 git clone https://github.com/russian-flags/city-flags.git
@@ -58,6 +58,6 @@ To add a region, install its package with `npm install @russian-flags/<package-n
 
 ## Data and licenses
 
-The build reads names, codes and aliases from each package’s `settlements` export and resolves each image through `flags/<slug>.svg`. For example, Vyborg’s flag is available at `dist/flags/leningrad-oblast/vyborg.svg` after the build.
+The build reads names, codes and aliases from each package’s `settlements` export and resolves each image through `flags/<slug>`. For example, Vyborg’s flag is available at `dist/flags/leningrad-oblast/vyborg.svg` after the build.
 
 Each collection’s license is included alongside its flags at `dist/flags/<package-name>/LICENSE`. The SVG files retain their original licensing terms.
