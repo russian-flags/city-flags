@@ -8,15 +8,15 @@
 
 Each row shows one example. Follow a package link to explore the rest of that collection.
 
-| Flag | Place | Collection | Flags in collection | npm package |
-| --- | --- | --- | ---: | --- |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/arkhangelsk-oblast@1.0.0/dist/flags/arkhangelsk.svg" width="90" alt="Flag of Arkhangelsk"> | Arkhangelsk | Arkhangelsk Oblast | 13 | [`arkhangelsk-oblast`](https://www.npmjs.com/package/@russian-flags/arkhangelsk-oblast) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/krasnodar-krai@0.1.0/dist/flags/anapa.svg" width="90" alt="Flag of Anapa"> | Anapa | Krasnodar Krai | 26 | [`krasnodar-krai`](https://www.npmjs.com/package/@russian-flags/krasnodar-krai) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/leningrad-oblast@1.1.0/dist/flags/vyborg.svg" width="90" alt="Flag of Vyborg"> | Vyborg | Leningrad Oblast | 72 | [`leningrad-oblast`](https://www.npmjs.com/package/@russian-flags/leningrad-oblast) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/moscow-oblast@1.0.0/dist/flags/korolev.svg" width="90" alt="Flag of Korolyov"> | Korolyov | Moscow Oblast | 74 | [`moscow-oblast`](https://www.npmjs.com/package/@russian-flags/moscow-oblast) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/republic-of-crimea@1.0.0/dist/flags/yalta.svg" width="90" alt="Flag of Yalta"> | Yalta | Crimea | 16 | [`republic-of-crimea`](https://www.npmjs.com/package/@russian-flags/republic-of-crimea) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/republic-of-tatarstan@1.0.0/dist/flags/agryz.svg" width="90" alt="Flag of Agryz"> | Agryz | Tatarstan | 24 | [`republic-of-tatarstan`](https://www.npmjs.com/package/@russian-flags/republic-of-tatarstan) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/samara-oblast@1.0.0/dist/flags/zhigulevsk.svg" width="90" alt="Flag of Zhigulyovsk"> | Zhigulyovsk | Samara Oblast | 11 | [`samara-oblast`](https://www.npmjs.com/package/@russian-flags/samara-oblast) |
+| Flag | Place | Collection | Plate code (2 digits) | Flags in collection | npm package |
+| --- | --- | --- | --- | ---: | --- |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/arkhangelsk-oblast@1.0.0/dist/flags/arkhangelsk.svg" width="90" alt="Flag of Arkhangelsk"> | Arkhangelsk | Arkhangelsk Oblast | 29 | 13 | [`arkhangelsk-oblast`](https://www.npmjs.com/package/@russian-flags/arkhangelsk-oblast) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/krasnodar-krai@0.1.0/dist/flags/anapa.svg" width="90" alt="Flag of Anapa"> | Anapa | Krasnodar Krai | 23, 93 | 26 | [`krasnodar-krai`](https://www.npmjs.com/package/@russian-flags/krasnodar-krai) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/leningrad-oblast@1.1.0/dist/flags/vyborg.svg" width="90" alt="Flag of Vyborg"> | Vyborg | Leningrad Oblast | 47 | 72 | [`leningrad-oblast`](https://www.npmjs.com/package/@russian-flags/leningrad-oblast) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/moscow-oblast@1.0.0/dist/flags/korolev.svg" width="90" alt="Flag of Korolyov"> | Korolyov | Moscow Oblast | 50, 90 | 74 | [`moscow-oblast`](https://www.npmjs.com/package/@russian-flags/moscow-oblast) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/republic-of-crimea@1.0.0/dist/flags/yalta.svg" width="90" alt="Flag of Yalta"> | Yalta | Crimea | 82 | 16 | [`republic-of-crimea`](https://www.npmjs.com/package/@russian-flags/republic-of-crimea) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/republic-of-tatarstan@1.0.0/dist/flags/agryz.svg" width="90" alt="Flag of Agryz"> | Agryz | Tatarstan | 16 | 24 | [`republic-of-tatarstan`](https://www.npmjs.com/package/@russian-flags/republic-of-tatarstan) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/samara-oblast@1.0.0/dist/flags/zhigulevsk.svg" width="90" alt="Flag of Zhigulyovsk"> | Zhigulyovsk | Samara Oblast | 63 | 11 | [`samara-oblast`](https://www.npmjs.com/package/@russian-flags/samara-oblast) |
 
 ## Quick start
 

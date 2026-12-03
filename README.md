@@ -8,15 +8,15 @@
 
 В каждой строке показан один флаг из коллекции. По ссылке на пакет можно посмотреть, какие ещё населённые пункты в неё входят.
 
-| Флаг | Населённый пункт | Коллекция | Всего флагов | Пакет npm |
-| --- | --- | --- | ---: | --- |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/arkhangelsk-oblast@1.0.0/dist/flags/arkhangelsk.svg" width="90" alt="Флаг города Архангельск"> | Архангельск | Архангельская область | 13 | [`arkhangelsk-oblast`](https://www.npmjs.com/package/@russian-flags/arkhangelsk-oblast) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/krasnodar-krai@0.1.0/dist/flags/anapa.svg" width="90" alt="Флаг города Анапа"> | Анапа | Краснодарский край | 26 | [`krasnodar-krai`](https://www.npmjs.com/package/@russian-flags/krasnodar-krai) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/leningrad-oblast@1.1.0/dist/flags/vyborg.svg" width="90" alt="Флаг города Выборг"> | Выборг | Ленинградская область | 72 | [`leningrad-oblast`](https://www.npmjs.com/package/@russian-flags/leningrad-oblast) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/moscow-oblast@1.0.0/dist/flags/korolev.svg" width="90" alt="Флаг города Королёв"> | Королёв | Московская область | 74 | [`moscow-oblast`](https://www.npmjs.com/package/@russian-flags/moscow-oblast) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/republic-of-crimea@1.0.0/dist/flags/yalta.svg" width="90" alt="Флаг города Ялта"> | Ялта | Крым | 16 | [`republic-of-crimea`](https://www.npmjs.com/package/@russian-flags/republic-of-crimea) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/republic-of-tatarstan@1.0.0/dist/flags/agryz.svg" width="90" alt="Флаг города Агрыз"> | Агрыз | Татарстан | 24 | [`republic-of-tatarstan`](https://www.npmjs.com/package/@russian-flags/republic-of-tatarstan) |
-| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/samara-oblast@1.0.0/dist/flags/zhigulevsk.svg" width="90" alt="Флаг города Жигулёвск"> | Жигулёвск | Самарская область | 11 | [`samara-oblast`](https://www.npmjs.com/package/@russian-flags/samara-oblast) |
+| Флаг | Населённый пункт | Коллекция | Автокод (2 цифры) | Всего флагов | Пакет npm |
+| --- | --- | --- | --- | ---: | --- |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/arkhangelsk-oblast@1.0.0/dist/flags/arkhangelsk.svg" width="90" alt="Флаг города Архангельск"> | Архангельск | Архангельская область | 29 | 13 | [`arkhangelsk-oblast`](https://www.npmjs.com/package/@russian-flags/arkhangelsk-oblast) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/krasnodar-krai@0.1.0/dist/flags/anapa.svg" width="90" alt="Флаг города Анапа"> | Анапа | Краснодарский край | 23, 93 | 26 | [`krasnodar-krai`](https://www.npmjs.com/package/@russian-flags/krasnodar-krai) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/leningrad-oblast@1.1.0/dist/flags/vyborg.svg" width="90" alt="Флаг города Выборг"> | Выборг | Ленинградская область | 47 | 72 | [`leningrad-oblast`](https://www.npmjs.com/package/@russian-flags/leningrad-oblast) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/moscow-oblast@1.0.0/dist/flags/korolev.svg" width="90" alt="Флаг города Королёв"> | Королёв | Московская область | 50, 90 | 74 | [`moscow-oblast`](https://www.npmjs.com/package/@russian-flags/moscow-oblast) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/republic-of-crimea@1.0.0/dist/flags/yalta.svg" width="90" alt="Флаг города Ялта"> | Ялта | Крым | 82 | 16 | [`republic-of-crimea`](https://www.npmjs.com/package/@russian-flags/republic-of-crimea) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/republic-of-tatarstan@1.0.0/dist/flags/agryz.svg" width="90" alt="Флаг города Агрыз"> | Агрыз | Татарстан | 16 | 24 | [`republic-of-tatarstan`](https://www.npmjs.com/package/@russian-flags/republic-of-tatarstan) |
+| <img src="https://cdn.jsdelivr.net/npm/@russian-flags/samara-oblast@1.0.0/dist/flags/zhigulevsk.svg" width="90" alt="Флаг города Жигулёвск"> | Жигулёвск | Самарская область | 63 | 11 | [`samara-oblast`](https://www.npmjs.com/package/@russian-flags/samara-oblast) |
 
 ## Быстрый старт
 
