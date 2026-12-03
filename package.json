@@ -1,5 +1,14 @@
 {
   "name": "@russian-flags/city-flags",
+  "keywords": [
+    "russian-flags",
+    "city-flags",
+    "municipal-flags",
+    "svg-flags",
+    "russia",
+    "флаги-городов",
+    "флаги-россии"
+  ],
   "type": "module",
   "scripts": {
     "build": "node build.js"
